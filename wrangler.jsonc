@@ -1,0 +1,15 @@
+{
+  // Static Astro site served as Worker assets.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "salem",
+  "compatibility_date": "2026-10-06",
+  "compatibility_flags": ["global_fetch_strictly_public"],
+  "assets": {
+    "directory": "./dist"
+  },
+  "observability": {
+    "enabled": true
+  },
+  // Required by `wrangler preview`, the command Workers Builds runs on non-main branches.
+  "previews": {}
+}
